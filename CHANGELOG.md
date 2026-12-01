@@ -1,3 +1,11 @@
+## [2.0.29](https://github.com/atos-actions/get-playwright-version/compare/v2.0.28...v2.0.29) (2026-12-01)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump lefthook from 2.2.3 to 2.2.4 ([#166](https://github.com/atos-actions/get-playwright-version/issues/166)) ([7868f59](https://github.com/atos-actions/get-playwright-version/commit/7868f59e581b1a4d59606f1b95024ac86a9fe829))
+* **deps-dev:** bump the commitlint group with 2 updates ([#167](https://github.com/atos-actions/get-playwright-version/issues/167)) ([56c4609](https://github.com/atos-actions/get-playwright-version/commit/56c460996a13a6231ee685062e6c8f5f21bf7723))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#168](https://github.com/atos-actions/get-playwright-version/issues/168)) ([52cdbdd](https://github.com/atos-actions/get-playwright-version/commit/52cdbdd5c837abc26f051c2b21a3b26ece7328a8))
+
 ## [2.0.28](https://github.com/atos-actions/get-playwright-version/compare/v2.0.27...v2.0.28) (2026-11-26)
 
 ### Dependencies and Other Build Updates
