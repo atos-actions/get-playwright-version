@@ -1,3 +1,11 @@
+## [2.0.30](https://github.com/atos-actions/get-playwright-version/compare/v2.0.29...v2.0.30) (2026-12-07)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump @biomejs/biome from 2.6.9 to 2.6.10 ([#171](https://github.com/atos-actions/get-playwright-version/issues/171)) ([58cac3d](https://github.com/atos-actions/get-playwright-version/commit/58cac3d84f020a7ac3c29d588dad649c620355de))
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#170](https://github.com/atos-actions/get-playwright-version/issues/170)) ([1b17699](https://github.com/atos-actions/get-playwright-version/commit/1b176991e695056667c74ce25d0b42bd44c60e4d))
+* **deps:** bump the atos-actions group with 3 updates ([#169](https://github.com/atos-actions/get-playwright-version/issues/169)) ([bbfc5e5](https://github.com/atos-actions/get-playwright-version/commit/bbfc5e5080dfb4bb0cc6ec59cee0600cd4850bf8))
+
 ## [2.0.29](https://github.com/atos-actions/get-playwright-version/compare/v2.0.28...v2.0.29) (2026-12-01)
 
 ### Dependencies and Other Build Updates
