@@ -1,3 +1,10 @@
+## [2.0.31](https://github.com/atos-actions/get-playwright-version/compare/v2.0.30...v2.0.31) (2026-12-09)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump lefthook from 2.2.4 to 2.3.1 ([#172](https://github.com/atos-actions/get-playwright-version/issues/172)) ([a249a3d](https://github.com/atos-actions/get-playwright-version/commit/a249a3d1839fccd900cab0d814613a44a60a2276))
+* **deps:** bump js-yaml from 5.5.0 to 5.5.1 ([#173](https://github.com/atos-actions/get-playwright-version/issues/173)) ([92c73e8](https://github.com/atos-actions/get-playwright-version/commit/92c73e80fb0f4570a49ebd7b6e7c8486e433cf2b))
+
 ## [2.0.30](https://github.com/atos-actions/get-playwright-version/compare/v2.0.29...v2.0.30) (2026-12-07)
 
 ### Dependencies and Other Build Updates
