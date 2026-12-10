@@ -1,3 +1,9 @@
+## [2.0.32](https://github.com/atos-actions/get-playwright-version/compare/v2.0.31...v2.0.32) (2026-12-10)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#174](https://github.com/atos-actions/get-playwright-version/issues/174)) ([cb36e95](https://github.com/atos-actions/get-playwright-version/commit/cb36e9579d2e9a6e9d2027897885e89e635bfe40))
+
 ## [2.0.31](https://github.com/atos-actions/get-playwright-version/compare/v2.0.30...v2.0.31) (2026-12-09)
 
 ### Dependencies and Other Build Updates
