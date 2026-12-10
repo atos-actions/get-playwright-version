@@ -42,7 +42,7 @@
 		"semantic-release-major-tag": "^0.3.2"
 	},
 	"optionalDependencies": {
-		"semantic-release": "^26.0.1"
+		"semantic-release": "^26.0.2"
 	},
 	"dependencies": {
 		"@actions/core": "^3.0.1",
