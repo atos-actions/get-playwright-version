@@ -1,3 +1,10 @@
+## [2.0.33](https://github.com/atos-actions/get-playwright-version/compare/v2.0.32...v2.0.33) (2026-12-11)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump lefthook from 2.3.1 to 2.3.2 ([#176](https://github.com/atos-actions/get-playwright-version/issues/176)) ([3c6f333](https://github.com/atos-actions/get-playwright-version/commit/3c6f33372ffc120ada1afba9b71fc4fead48a64b))
+* **deps:** bump semantic-release ([#175](https://github.com/atos-actions/get-playwright-version/issues/175)) ([38e33a1](https://github.com/atos-actions/get-playwright-version/commit/38e33a185614a5fdd250a73efa7df66df23e5169))
+
 ## [2.0.32](https://github.com/atos-actions/get-playwright-version/compare/v2.0.31...v2.0.32) (2026-12-10)
 
 ### Dependencies and Other Build Updates
