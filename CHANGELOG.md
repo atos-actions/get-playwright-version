@@ -1,3 +1,9 @@
+## [2.0.34](https://github.com/atos-actions/get-playwright-version/compare/v2.0.33...v2.0.34) (2026-12-13)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump js-yaml from 5.5.1 to 5.6.0 ([#177](https://github.com/atos-actions/get-playwright-version/issues/177)) ([7bc3bc9](https://github.com/atos-actions/get-playwright-version/commit/7bc3bc90260f9b213dea456c224ed8d5f415ed80))
+
 ## [2.0.33](https://github.com/atos-actions/get-playwright-version/compare/v2.0.32...v2.0.33) (2026-12-11)
 
 ### Dependencies and Other Build Updates
