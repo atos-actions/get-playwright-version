@@ -1,3 +1,12 @@
+## [2.0.36](https://github.com/atos-actions/get-playwright-version/compare/v2.0.35...v2.0.36) (2026-12-23)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump @biomejs/biome from 2.6.10 to 2.6.11 ([#180](https://github.com/atos-actions/get-playwright-version/issues/180)) ([8a83872](https://github.com/atos-actions/get-playwright-version/commit/8a838728456724a2993add56f2ff433456e02c01))
+* **deps-dev:** bump @vercel/ncc from 0.45.0 to 0.45.1 ([#179](https://github.com/atos-actions/get-playwright-version/issues/179)) ([f150b77](https://github.com/atos-actions/get-playwright-version/commit/f150b7772c9f1bf5082c8c56cbf3603d5ac7a9cc))
+* **deps-dev:** bump lefthook from 2.3.2 to 2.3.3 ([#182](https://github.com/atos-actions/get-playwright-version/issues/182)) ([e02f5e9](https://github.com/atos-actions/get-playwright-version/commit/e02f5e908c0c1ddeaa7144dcd45eceae6744b31f))
+* **deps:** bump js-yaml from 5.6.0 to 5.6.1 ([#184](https://github.com/atos-actions/get-playwright-version/issues/184)) ([29be963](https://github.com/atos-actions/get-playwright-version/commit/29be96347114f98603c753e5514b041bc328f78a))
+
 ## [2.0.35](https://github.com/atos-actions/get-playwright-version/compare/v2.0.34...v2.0.35) (2026-12-14)
 
 ### Dependencies and Other Build Updates
