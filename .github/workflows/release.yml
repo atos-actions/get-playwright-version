@@ -25,7 +25,7 @@ jobs:
     permissions:
       contents: write
       packages: write
-    uses: atos-actions/actions/.github/workflows/release.yml@29046166003388f55cac23504bb28edafae73602 # v3.2.29
+    uses: atos-actions/actions/.github/workflows/release.yml@76d672f2d327c79bc2bd03c7ebd9277c7ba799ac # v3.2.30
     secrets:
       RELEASE_APP_ID: ${{ secrets.RELEASE_APP_ID }}
       RELEASE_APP_PRIVATE_KEY: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}

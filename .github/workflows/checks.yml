@@ -24,14 +24,14 @@ concurrency:
 jobs:
   pr-lint:
     name: "▶️ actions"
-    uses: atos-actions/actions/.github/workflows/lint-pr.yml@29046166003388f55cac23504bb28edafae73602 # v3.2.29
+    uses: atos-actions/actions/.github/workflows/lint-pr.yml@76d672f2d327c79bc2bd03c7ebd9277c7ba799ac # v3.2.30
     permissions:
       contents: read
       pull-requests: write
 
   npm-lint:
     name: "▶️ actions"
-    uses: atos-actions/actions/.github/workflows/lint-code.yml@29046166003388f55cac23504bb28edafae73602 # v3.2.29
+    uses: atos-actions/actions/.github/workflows/lint-code.yml@76d672f2d327c79bc2bd03c7ebd9277c7ba799ac # v3.2.30
 
   test:
     name: "▶📌"
