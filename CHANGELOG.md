@@ -1,3 +1,10 @@
+## [2.0.38](https://github.com/atos-actions/get-playwright-version/compare/v2.0.37...v2.0.38) (2026-12-31)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump @biomejs/biome from 2.6.11 to 2.6.12 ([#186](https://github.com/atos-actions/get-playwright-version/issues/186)) ([68fdf3d](https://github.com/atos-actions/get-playwright-version/commit/68fdf3d196cc6ab25e05293dadfc44a3eb7d21f1))
+* **deps:** bump js-yaml from 5.6.1 to 5.6.2 ([#187](https://github.com/atos-actions/get-playwright-version/issues/187)) ([791b341](https://github.com/atos-actions/get-playwright-version/commit/791b3411bef40eee57fc7a886ae7bbb9f9387b2e))
+
 ## [2.0.37](https://github.com/atos-actions/get-playwright-version/compare/v2.0.36...v2.0.37) (2026-12-27)
 
 ### Dependencies and Other Build Updates
